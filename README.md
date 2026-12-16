@@ -2,7 +2,7 @@
 
 Desarrollador de software y creador de contenido.
 
-🔗 **Ver en línea:** https://rafaeel2022-art.github.io/portafolio/
+🔗 **Ver en línea:** https://rafaeel2022-art.github.io/Portafolio/
 
 ## Qué hago
 
